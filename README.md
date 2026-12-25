@@ -1,7 +1,7 @@
 I study Statistics at Universitas Indonesia and test whether trading signals and machine learning
 models hold up once costs, luck and unseen data are counted.
 
-**Looking for a full-time internship from January to June 2027** in quant research, machine learning
+**Looking for an internship from January to June 2027** in quant research, machine learning
 or data science.
 
 ### Carry and momentum in crypto perpetuals
