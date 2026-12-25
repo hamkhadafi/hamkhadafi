@@ -18,9 +18,6 @@ gave a net Sharpe ratio of 1.08, but the 95% interval runs from -0.40 to 2.64, s
 
 ### Other projects
 
-- [Smart waste detection](https://github.com/hamkhadafi/smart-waste-detection): a YOLOv8 model with a
-  [demo](https://huggingface.co/spaces/Khaaa0/smart-waste-detection) you can try in the browser. mAP@50 of
-  0.535 on test photos, weakest on plastic.
 - [GOOGL return prediction](https://github.com/hamkhadafi/googl-stock-prediction): LightGBM, TFT and an
   iTransformer I wrote from the paper. None clearly beat holding the stock.
 - [Gojek app reviews](https://github.com/hamkhadafi/gojek-reviews-topic-modeling): among reviews of ten
